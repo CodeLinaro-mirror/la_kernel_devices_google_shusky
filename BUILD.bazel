@@ -275,7 +275,6 @@ lto_dependant_kernel_module(
     outs = [
         # keep sorted
         "drivers/block/zram/zcomp_cpu.ko",
-        "drivers/block/zram/zcomp_eh.ko",
         "drivers/block/zram/zram_gs.ko",
         "drivers/bts/bts.ko",
         "drivers/clk/gs/clk_exynos_gs.ko",
@@ -355,7 +354,6 @@ lto_dependant_kernel_module(
         "drivers/soc/google/debug/pixel-suspend-diag.ko",
         "drivers/soc/google/debug/sjtag-driver.ko",
         "drivers/soc/google/ect_parser.ko",
-        "drivers/soc/google/eh/eh.ko",
         "drivers/soc/google/exynos-bcm_dbg-dump.ko",
         "drivers/soc/google/exynos-cpuhp.ko",
         "drivers/soc/google/exynos-cpupm.ko",
